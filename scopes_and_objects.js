@@ -3,24 +3,22 @@ var globalCount = 6;
 console.log(globalCount);
 
 // TODO: Create a function that demonstrates local scope
-function demonstrateLocalScope() {
+
+function demonstratedLocalScope() {
     var localCount = 10;
     console.log(localCount);
 }
-demonstrateLocalScope();
-    var localCount = 10;
-    
-
-
-console.log(localCount) 
+demonstratedLocalScope();
 
 // TODO: Create a function that tries to modify both variables
-function modifyVariables() {
+function modifiedVariables() {
     globalCount = 15;
- {  localCount = 20;
-    } 
+    localCount = 20;
 }
 
+modifiedVariables();
+console.log(globalCount);
+console.log(localCount);
 
 // TODO: Create a Student constructor function
 function Student(name, age) {
